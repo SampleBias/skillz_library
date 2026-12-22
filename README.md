@@ -21,7 +21,7 @@ if you want to go fast, go deep first. throughput without evidence is just expen
 
 ## how i actually use them
 
-start with `$ut-mode`, a description of the work, and what “done” looks like. it loads the others, implements or repairs with patrs, runs amark, verifies with vers, and only then lets qc make a call.
+start with `$ut-mode`, a description of the work, and what “done” looks like. it loads the others, implements or repairs with patrs, runs amark, verifies with vers, and only then lets qc make a call. amark, vers, and the independent review can each run in a separate subagent. a subagent that implemented the change is not an independent reviewer, and `--trust-reviews` stays your attestation.
 
 you can also use any of them alone. `$vers` on a crate you don't trust. `$packet` when the request is still fuzzy. `$amark` when the comments have started narrating the code. packet is optional; the rest make up the rust workflow.
 

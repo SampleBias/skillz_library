@@ -48,4 +48,4 @@ done
 
 Start a new Grok Build session if needed; use `/skills` to inspect the list or run `grok inspect` from the project. User-invocable skills appear as slash commands. These instructions apply to Grok Build, not the Grok chat website. See [Grok Build skills](https://docs.x.ai/build/features/skills-plugins-marketplaces).
 
-Host discovery and permission rules can change. A skill is guidance, not permission to execute code or use independent reviewers. VERS needs a Rust toolchain, cached dependencies, a Git-root workspace and an appropriate isolation decision; see its [integration guide](../skills/vers/references/integration.md).
+Host discovery and permission rules can change. A skill is guidance, not permission to execute candidate code. A request for UT_MODE, VERS, or an independent review authorizes separate review subagents on a host that provides them. VERS `--trust-reviews` remains the user's attestation of provenance. VERS needs a Rust toolchain, cached dependencies, a Git-root workspace and an appropriate isolation decision; see its [integration guide](../skills/vers/references/integration.md).
